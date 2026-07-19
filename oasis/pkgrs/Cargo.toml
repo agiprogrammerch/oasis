@@ -1,0 +1,29 @@
+[package]
+name = "pkgrs"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "pkgrs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pkgrs"
+path = "src/main.rs"
+
+[dependencies]
+serde         = { workspace = true }
+serde_json    = { workspace = true }
+toml          = { workspace = true }
+sha2          = { workspace = true }
+ed25519-dalek = { workspace = true }
+thiserror     = { workspace = true }
+anyhow        = { workspace = true }
+log           = { workspace = true }
+clap          = { workspace = true }
+walkdir       = { workspace = true }
+tar           = { workspace = true }
+zstd          = { workspace = true }
+flate2        = { workspace = true }
+chrono        = { workspace = true }
+rand          = { workspace = true }

@@ -1,0 +1,19 @@
+[package]
+name = "kernel"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "kernel"
+path = "src/lib.rs"
+
+[[bin]]
+name = "kernel-demo"
+path = "src/main.rs"
+
+[dependencies]
+syscalls = { path = "../syscalls" }
+log      = { workspace = true }
+sha2     = { workspace = true }
+thiserror= { workspace = true }
+bitflags = "2"

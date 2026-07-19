@@ -1,0 +1,9 @@
+Package: hello
+Version: 1.0
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: Oasis Developers <dev@oasis.invalid>
+Depends: libc (>= 2.31)
+Description: Hello, Oasis!
+ A tiny greetings binary used to exercise the pkgrs package format.

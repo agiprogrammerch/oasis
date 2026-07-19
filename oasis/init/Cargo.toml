@@ -1,0 +1,13 @@
+[package]
+name = "init"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "init"
+path = "src/main.rs"
+
+[dependencies]
+syscalls = { path = "../syscalls" }
+log      = { workspace = true }
+anyhow   = { workspace = true }
